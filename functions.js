@@ -34,3 +34,18 @@ function check(n)
 }
 check(25);
 
+let a=25;
+let b=20;
+//arthimetic operaters
+console.log(a+b);
+console.log(a-b);
+console.log(a*b);
+console.log(a%b);
+console.log(a*a);
+console.log(b*b);
+//comparison operaters
+console.log(a>b);
+console.log(a==b);
+console.log(a<b);
+
+
